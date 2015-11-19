@@ -12,6 +12,7 @@ This project is made by five sub-projects:
 
 5. diagnosis.it3.mydsl.sdk: This project is generated automatically by Xtext
 
+
 In order to deploy the DSL you must follow the following steps:
 
 1. Re-build all projects.
@@ -19,6 +20,10 @@ In order to deploy the DSL you must follow the following steps:
 2. Click in any of the diagnosis.it3.mydsl projects and select Run As
 
 3. Configure the execution with the following parameters:
+
+- Run As Eclipse Application
+- Program arguments: -os ${target.os} -ws ${target.ws} -arch ${target.arch} -nl ${target.nl} -consoleLog
+- VM arguments: -Dosgi.requiredJavaVersion=1.6 -Xms40m -XX:MaxPermSize=128m -Xmx512m
 
 
 
